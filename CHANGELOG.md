@@ -1,5 +1,11 @@
 ## Release Notes
 
+## [1.3.5-srcdslab]
+
+### Changed
+
+- CI: releases go through the shared `srcdslab/ci-workflows` release workflow (the old tag job could leave the `latest` release missing or broken), and the plugin is also built with the newest SourceMod snapshot.
+
 ## [1.3.4-srcdslab]
 
 Port of Save Scores 1.3.4 by exvel

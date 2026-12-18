@@ -8,7 +8,7 @@
 #include <clientprefs>
 #define REQUIRE_EXTENSIONS
 
-#define PLUGIN_VERSION "1.3.4-srcdslab"
+#define PLUGIN_VERSION "1.3.5-srcdslab"
 
 enum struct SavedScore
 {

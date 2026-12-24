@@ -1,5 +1,11 @@
 ## Release Notes
 
+## [1.3.6-srcdslab]
+
+### Changed
+
+- CI: Dependabot PRs are squashed by the shared `srcdslab/ci-workflows` workflow once CI is green (GitHub blocks the old `pull_request_target` workflow since 2026-12-02).
+
 ## [1.3.5-srcdslab]
 
 ### Changed
